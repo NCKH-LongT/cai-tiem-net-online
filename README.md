@@ -1,14 +1,18 @@
 # cai-tiem-net-online
 
-Tên repository này hiện là **trang điều hướng**; chưa có mã nguồn hoặc bản chạy riêng. Dự án NETVERSE 3D đang được phát triển và chia sẻ tại **[NCKH-LongT/CaiTiemNetOnline](https://github.com/NCKH-LongT/CaiTiemNetOnline)**. Hãy vào repo chính để xem ảnh, tính năng, hướng dẫn cài đặt, kiến trúc và cách đóng góp.
+**Language: [English](README.md) · [Tiếng Việt](README.vi.md)**
 
-## Dành cho người tìm dự án
+This repository is a navigation page for NETVERSE 3D. It does not contain a separate application or installation package. The active source code, screenshots, setup instructions and contribution links are in [NCKH-LongT/CaiTiemNetOnline](https://github.com/NCKH-LongT/CaiTiemNetOnline).
 
-- [README và cách chạy NETVERSE 3D](https://github.com/NCKH-LongT/CaiTiemNetOnline#readme)
-- [Hướng dẫn chơi](https://github.com/NCKH-LongT/CaiTiemNetOnline/blob/main/tutorial.md)
-- [Danh sách giấy phép asset](https://github.com/NCKH-LongT/CaiTiemNetOnline/blob/main/docs/ASSET_LICENSES.md)
-- [Profile NCKH-LongT](https://github.com/NCKH-LongT) · [người duy trì](https://github.com/truonglongkt2021)
+## Find the active project
 
-## Giấy phép
+- [Overview and local Docker setup](https://github.com/NCKH-LongT/CaiTiemNetOnline#readme)
+- [Illustrated player guide](https://github.com/NCKH-LongT/CaiTiemNetOnline/blob/main/tutorial.md)
+- [Asset license inventory](https://github.com/NCKH-LongT/CaiTiemNetOnline/blob/main/docs/ASSET_LICENSES.md)
 
-Nội dung gốc trong repository này được chia sẻ theo [PolyForm Noncommercial 1.0.0](LICENSE) cho mục đích nghiên cứu và học tập phi thương mại. Repo chính có giấy phép và ngoại lệ asset riêng; hãy đọc các điều khoản tại đó trước khi sử dụng. Hiện chưa có phần mềm để cài đặt từ repo này.
+Maintained by [NCKH-LongT](https://github.com/NCKH-LongT) and [truonglongkt2021](https://github.com/truonglongkt2021).
+
+## License
+
+Original content in this navigation repository is shared under [PolyForm Noncommercial 1.0.0](LICENSE) for noncommercial research and study. The active NETVERSE 3D repository has its own license and third-party asset notices; review those terms before using its code or assets. There is no software to install from this repository.
+
